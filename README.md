@@ -8,9 +8,9 @@
 ---
 
 ## Demo
+[demo video](media/nyc-rat-watch-demo.gif)
 
-
-[Real-Time Video](https://youtube.com/shorts/BRPpiOziKe4?is=Tw6kfTSUW_6mvlJo)
+[Full Video](https://youtube.com/shorts/BRPpiOziKe4?is=Tw6kfTSUW_6mvlJo)
 
 ## Design Goals
 - Retrieve and display current NYC 311 data on the ESP32
