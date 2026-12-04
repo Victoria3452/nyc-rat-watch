@@ -8,7 +8,9 @@
 ---
 
 ## Demo
-[demo video](media/nyc-rat-watch-demo.gif)
+<p>
+  <img src="media/nyc-rat-watch-demo.gif" alt="demo video" width="300">
+</p>
 
 [Full Video](https://youtube.com/shorts/BRPpiOziKe4?is=Tw6kfTSUW_6mvlJo)
 
