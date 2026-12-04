@@ -10,10 +10,15 @@
 ## Demo
 
 
-[Real-Time Video](tbd)
+[Real-Time Video](https://youtube.com/shorts/BRPpiOziKe4?is=Tw6kfTSUW_6mvlJo)
 
 ## Design Goals
-
+- Retrieve and display current NYC 311 data on the ESP32
+- Servo horn points toward information on the ESP32 physically representing the data
+- Extend enclosure which fits all components together to be reminiscent of NYC subway
+- Servo horn fits the theme of the enclosure and overall project with a rat holding a pizza slice
+- Users can easily navigate between 3 different screens to see relevant rat sighting information
+- Each button on the ESP32 serves a distinct purpose
 
 ---
 
