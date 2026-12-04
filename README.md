@@ -1,7 +1,7 @@
 # nyc-rat-watch
 
 ## About
-**NYC Rat Watch** is ...
+**NYC Rat Watch** is a tangible notification system that displays NYC rat sightings using data from the NYC 311 API. An ESP32 connects to WiFi to retrieve sighting data and displays citywide counts, borough comparisons, and nearby reports on its built-in screen. A servo-driven indicator translates the data into physical movement, housed in a custom 3D-printed enclosure. The enclosure and servo horn are inspired by the NYC Subway and Pizza Rat meme.
 
 **[Blog Post](tbd)**
 
